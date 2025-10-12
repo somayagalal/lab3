@@ -1,3 +1,5 @@
 "# Lab 3"  
 "edit"
+"ex 1"
+"ex 2 "
 "# Lab 3" 
